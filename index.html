@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOL You’re Underage — Home</title>
+
+  <!-- Fonts & meta (Hero font Playfair Display, headings/body Montserrat) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="The ultimate university guide for minors (international student ver.)">
+</head>
+<body class="theme-light">
+
+  <!-- Section: Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="LOL You're Underage home">
+        <!-- Placeholder circular logo -->
+        <img class="site-logo" src="logo.png" alt="LOL You're Underage logo" width="55" height="62">
+        <span class="site-title">LOL You’re Underage</span>
+      </a>
+
+      <!-- Responsive nav / hamburger -->
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle">
+          <span class="hamburger"></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <ul id="primary-nav" class="nav-list">
+          <li class="nav-item"><a href="index.html">Home <span class="nav-desc">Quick start & overview</span></a></li>
+          <li class="nav-item"><a href="about.html">About <span class="nav-desc">Why this site exists</span></a></li>
+          <li class="nav-item"><a href="finance.html">Finance <span class="nav-desc">Banking & payment tips</span></a></li>
+          <li class="nav-item"><a href="phone.html">Phone Plans <span class="nav-desc">Getting a local number</span></a></li>
+          <li class="nav-item"><a href="mustread.html">MUST READ <span class="nav-desc">Enrolment paperwork</span></a></li>
+          <li class="nav-item"><a href="timeline.html">Timeline <span class="nav-desc">Step-by-step checklist</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- Region selection + theme toggle -->
+      <div class="header-actions">
+        <label class="region-label" for="region-select">Region</label>
+        <select id="region-select" aria-label="Select region">
+          <option value="Hong Kong">Hong Kong</option>
+          <option value="China">China</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Australia">Australia</option>
+          <option value="Ireland">Ireland</option>
+          <option value="Malaysia">Malaysia</option>
+          <option value="Singapore">Singapore</option>
+          <option value="Canada">Canada</option>
+        </select>
+
+        <button id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle light/dark">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section: Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-heading">The ultimate university guide for minors <span class="hero-sub">(international student ver.)</span></h1>
+          <p class="hero-lead">Use the region selector (top-right) to choose your location. Start with your region, then explore Finance, Phone Plans and MUST READ pages for region-specific rules, temporary workarounds and tips you can rely on until your 18th birthday.</p>
+          <p class="quick-actions">
+            <a class="btn primary" href="finance.html">Start with Finance</a>
+            <a class="btn ghost" href="mustread.html">MUST READ — Enrolment</a>
+          </p>
+        </div>
+
+        <!-- Hero image placeholder (University of Hong Kong campus image placeholder) -->
+        <figure class="hero-image" aria-hidden="true">
+          <img src="hkubs.jpg" width="600" height="350" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section: How to use (Home content) -->
+    <section class="how-to container">
+      <h2 class="section-heading">How to use this site</h2>
+      <ol class="steps">
+        <li><strong>Select your region</strong> from the top-right dropdown — today Hong Kong content is available.</li>
+        <li><strong>Open Finance, Phone Plans, or MUST READ</strong> to see region-specific rules and temporary workarounds for common issues (banking, local phone, university paperwork).</li>
+        <li><strong>Follow step-by-step tips</strong> to set up temporary alternatives (e.g., use a parent's Wise card for purchases until you can open your own local account).</li>
+      </ol>
+
+      <div class="note">
+        <strong>Note:</strong> This guide lists temporary solutions you can use until you turn 18 — always check the original source links on each page if you need to confirm rules or documentation.
+      </div>
+    </section>
+  </main>
+
+  <!-- Section: Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <small>© <span id="year"></span> LOL You’re Underage</small>
+        <p class="contact">Contact: <a href="tel:+85267676767">+852 6767 6767</a></p>
+      </div>
+      <div class="footer-right">
+        <a href="about.html">About</a> · <a href="finance.html">Finance</a> · <a href="phone.html">Phone Plans</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

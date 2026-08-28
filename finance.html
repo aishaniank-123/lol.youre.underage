@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Finance — LOL You’re Underage</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="site-logo" src="logo.png" alt="LOL You're Underage logo" width="55" height="62"><span class="site-title">LOL You’re Underage</span></a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-finance" id="nav-toggle-finance">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="primary-nav-finance" class="nav-list">
+          <li class="nav-item"><a href="index.html">Home <span class="nav-desc">Quick start & overview</span></a></li>
+          <li class="nav-item"><a href="about.html">About <span class="nav-desc">Why this site exists</span></a></li>
+          <li class="nav-item"><a href="finance.html">Finance <span class="nav-desc">Banking & payment tips</span></a></li>
+          <li class="nav-item"><a href="phone.html">Phone Plans <span class="nav-desc">Getting a local number</span></a></li>
+          <li class="nav-item"><a href="timeline.html">Timeline <span class="nav-desc">Step-by-step arrival plan</span></a></li>
+          <li class="nav-item"><a href="mustread.html">MUST READ <span class="nav-desc">Enrolment paperwork</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <label class="region-label" for="region-select-finance">Region</label>
+        <select id="region-select-finance" aria-label="Select region">
+          <option value="Hong Kong">Hong Kong</option>
+          <option value="China">China</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Australia">Australia</option>
+          <option value="Ireland">Ireland</option>
+          <option value="Malaysia">Malaysia</option>
+          <option value="Singapore">Singapore</option>
+          <option value="Canada">Canada</option>
+        </select>
+
+        <button id="theme-toggle-finance" class="theme-toggle" aria-pressed="false">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section: Finance content -->
+  <main class="container">
+    <section class="finance">
+      <h2 class="section-heading">Finance — Hong Kong (region)</h2>
+
+      <div id="region-warning" class="region-warning" hidden>
+        <strong>Note:</strong> Content for this region is under construction. Use the region selector to switch to a region with available content.
+      </div>
+
+      <!-- Two-column layout -->
+      <div class="two-column">
+        <!-- Left column: Not allowed / constraints + bank/logo SVG -->
+        <div class="col not-allowed">
+          <h3>What you may not be allowed to do (examples)</h3>
+
+          <ul>
+            <li><strong>Open a full local HK bank account independently:</strong> Many banks require 18+ or parental/guardian presence/consent; virtual banks commonly require 18.</li>
+            <li><strong>Link cards/accounts to some local e-wallets:</strong> AlipayHK and WeChat Pay HK often require locally issued HK bank cards/accounts.</li>
+            <li><strong>Top up Octopus Wallet directly:</strong> Regular Octopus wallet top-ups expect HK bank/FPS or HK-issued cards; tourist product differs.</li>
+          </ul>
+
+          <h4>Payment methods (visual)</h4>
+          <p class="muted">Top row: services typically for 18+. Bottom row: services or products that commonly offer youth/under-18 options (may require parental consent).</p>
+
+          <!-- Inline SVG with stylized logo badges (accessible) -->
+          <div class="bank-matrix" role="img" aria-label="Payment methods in Hong Kong, top row for 18 plus, bottom row for under 18 options">
+            <!-- (SVG kept as before) -->
+            <svg viewBox="0 0 820 380" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="false" role="img">
+              <title>Hong Kong payments — over 18 (top) vs under 18 options (bottom)</title>
+
+              <style>
+                .grp-title { font: 700 14px 'Montserrat', sans-serif; fill:#1C1C69; }
+                .badge-text { font: 700 13px 'Montserrat', sans-serif; fill:#ffffff; }
+                .badge-text-small { font: 600 11px 'Montserrat', sans-serif; fill:#111; }
+                .under-text { font: 600 11px 'Montserrat', sans-serif; fill:#111; }
+                .box { rx:8; }
+              </style>
+
+              <text x="20" y="28" class="grp-title">Over 18 — typical (top)</text>
+              <text x="20" y="170" class="grp-title">Under 18 — youth / parental-consent options (bottom)</text>
+
+              <!-- Top row badges -->
+              <g transform="translate(20,40)" aria-label="HSBC logo (stylized)">
+                <rect x="0" y="0" width="150" height="56" class="box" fill="#DB0011"/>
+                <text x="14" y="34" class="badge-text">HSBC</text>
+              </g>
+
+              <g transform="translate(185,40)" aria-label="Hang Seng logo (stylized)">
+                <rect x="0" y="0" width="150" height="56" class="box" fill="#0A7A46"/>
+                <text x="14" y="28" class="badge-text">Hang Seng</text>
+                <text x="14" y="44" class="badge-text-small">Bank</text>
+              </g>
+
+              <g transform="translate(350,40)" aria-label="Standard Chartered logo (stylized)">
+                <rect x="0" y="0" width="170" height="56" class="box" fill="#0077C8"/>
+                <text x="14" y="24" class="badge-text">Standard</text>
+                <text x="14" y="44" class="badge-text">Chartered</text>
+              </g>
+
+              <g transform="translate(540,40)" aria-label="Bank of China Hong Kong logo (stylized)">
+                <rect x="0" y="0" width="150" height="56" class="box" fill="#C8102E"/>
+                <text x="14" y="34" class="badge-text">BOC (HK)</text>
+              </g>
+
+              <g transform="translate(20,100)" aria-label="ZA Bank logo (stylized)">
+                <rect x="0" y="0" width="120" height="48" class="box" fill="#4A4A4A"/>
+                <text x="12" y="30" class="badge-text">ZA Bank</text>
+              </g>
+
+              <g transform="translate(150,100)" aria-label="Mox logo (stylized)">
+                <rect x="0" y="0" width="120" height="48" class="box" fill="#1A9CFC"/>
+                <text x="12" y="30" class="badge-text">Mox</text>
+              </g>
+
+              <g transform="translate(280,100)" aria-label="AlipayHK logo (stylized)">
+                <rect x="0" y="0" width="140" height="48" class="box" fill="#2F74D0"/>
+                <text x="12" y="30" class="badge-text">AlipayHK</text>
+              </g>
+
+              <g transform="translate(430,100)" aria-label="WeChat Pay HK logo (stylized)">
+                <rect x="0" y="0" width="170" height="48" class="box" fill="#2CC36B"/>
+                <text x="12" y="30" class="badge-text">WeChat Pay HK</text>
+              </g>
+
+              <g transform="translate(610,100)" aria-label="Octopus logo (stylized)">
+                <rect x="0" y="0" width="160" height="48" class="box" fill="#FFB400"/>
+                <text x="12" y="30" class="badge-text">Octopus</text>
+              </g>
+
+              <!-- Bottom row badges -->
+              <g transform="translate(20,200)" aria-label="HSBC Teens (stylized)">
+                <rect x="0" y="0" width="170" height="56" class="box" fill="#ffffff" stroke="#ddd"/>
+                <text x="12" y="24" class="under-text">HSBC Teens / Children</text>
+                <text x="12" y="42" class="under-text">(parental consent)</text>
+              </g>
+
+              <g transform="translate(210,200)" aria-label="Hang Seng Family+ (stylized)">
+                <rect x="0" y="0" width="170" height="56" class="box" fill="#ffffff" stroke="#ddd"/>
+                <text x="12" y="24" class="under-text">Hang Seng Family+</text>
+                <text x="12" y="42" class="under-text">(under-18)</text>
+              </g>
+
+              <g transform="translate(400,200)" aria-label="BOCHK i-Free (stylized)">
+                <rect x="0" y="0" width="170" height="56" class="box" fill="#ffffff" stroke="#ddd"/>
+                <text x="12" y="24" class="under-text">BOCHK i-Free</text>
+                <text x="12" y="42" class="under-text">(parents / children)</text>
+              </g>
+
+              <g transform="translate(590,200)" aria-label="Octopus top-up (stylized)">
+                <rect x="0" y="0" width="200" height="56" class="box" fill="#ffffff" stroke="#ddd"/>
+                <text x="12" y="24" class="under-text">Octopus top-up</text>
+                <text x="12" y="42" class="under-text">(cash / tourist app)</text>
+              </g>
+
+              <g transform="translate(20,270)" aria-label="Wise (stylized)">
+                <rect x="0" y="0" width="200" height="44" class="box" fill="#60B3FF"/>
+                <text x="12" y="28" class="badge-text">Wise (use via parent)</text>
+              </g>
+
+              <text x="20" y="350" font-family="Montserrat, sans-serif" font-size="11" fill="#666">Note: stylized badges — replace with official logos when you have rights to use them.</text>
+            </svg>
+          </div>
+
+          <p class="sources" style="margin-top:14px;"><strong>Sources:</strong> bank youth account pages (HSBC, Hang Seng, BOCHK), Wise/Octopus guidance. See links in references below.</p>
+        </div>
+
+        <!-- Right column: Temporary solutions -->
+        <div class="col solutions">
+          <h3>Temporary solutions (until you turn 18)</h3>
+
+          <article class="solution">
+            <h4>Use a parent’s or guardian’s Wise account / card</h4>
+            <p>Example workflow: a parent or guardian opens/uses their Wise account and card to make payments on your behalf. You can receive money via Wise transfers and pay back via direct transfer to their Wise account. Wise issues debit cards that work for store purchases and international transfers; however, Wise cards/accounts issued outside Hong Kong often cannot be linked to AlipayHK / WeChat Pay HK / Octopus for in-app top-ups.</p>
+
+            <p><strong>Shortcomings:</strong> Because Wise is not a locally-issued HK bank card, linking to AlipayHK, WeChat Pay HK or Octopus mobile wallet is typically not supported. That means you may still need cash or direct FPS transfers for some local services. For Octopus specifically, the usual path is: Wise → transfer HKD to a Hong Kong bank account → FPS → Octopus top-up.</p>
+          </article>
+
+          <article class="solution">
+            <h4>Open a youth bank account with parent present</h4>
+            <p>Many major banks (HSBC, Hang Seng, Standard Chartered, BoC (HK)) offer youth/children accounts — they allow a parent/guardian to open and operate accounts for under-18s with varying levels of card/online access. These sometimes provide ATM/debit cards (limited) and local FPS top-ups.</p>
+            <p><strong>Practical notes:</strong> While youth accounts give local access, younger accounts often restrict online linking and some e-wallet integrations until the account-holder is 18. Virtual banks may require 18+.</p>
+          </article>
+
+          <article class="solution">
+            <h4>Use cash, convenience-store top-ups, or tourist Octopus</h4>
+            <p>If you cannot top up Octopus via an international card, you can use cash top-ups at convenience stores, or use the dedicated "Octopus for Tourists" product/app where international cards may be accepted under restrictions (tourist-only product). Regular Octopus app top-ups normally require local bank/FPS or locally issued card.</p>
+          </article>
+
+          <p class="references"><strong>Selected references and further reading:</strong>
+            <ul>
+              <li><a href="https://www.hsbc.com.hk/accounts/products/teens/" target="_blank" rel="noopener">HSBC Teens (youth account)</a></li>
+              <li><a href="https://www.hangseng.com/en-hk/personal/banking-services/integrated-account/offers-for-under-18/" target="_blank" rel="noopener">Hang Seng — offers for under 18</a></li>
+              <li><a href="https://www.bochk.com/en/ifree/parentsandchildren.html" target="_blank" rel="noopener">BOC (HK) — parents & children</a></li>
+              <li><a href="https://wise.com/hk/blog/octopus-wallet" target="_blank" rel="noopener">Wise — Octopus Wallet overview (practical notes)</a></li>
+              <li><a href="https://www.octopus.com.hk/en/consumer/mobile-payment/wallet/about/index.html" target="_blank" rel="noopener">Octopus Wallet — official</a></li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <small>© <span id="year-finance"></span> LOL You’re Underage</small>
+      </div>
+      <div class="footer-right"><a href="index.html">Home</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Timeline — LOL You’re Underage</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="site-logo" src="logo.png" alt="LOL You're Underage logo" width="55" height="62"><span class="site-title">LOL You’re Underage</span></a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-timeline" id="nav-toggle-timeline">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="primary-nav-timeline" class="nav-list">
+          <li class="nav-item"><a href="index.html">Home <span class="nav-desc">Quick start & overview</span></a></li>
+          <li class="nav-item"><a href="about.html">About <span class="nav-desc">Why this site exists</span></a></li>
+          <li class="nav-item"><a href="finance.html">Finance <span class="nav-desc">Banking & payment tips</span></a></li>
+          <li class="nav-item"><a href="phone.html">Phone Plans <span class="nav-desc">Getting a local number</span></a></li>
+          <li class="nav-item"><a href="timeline.html">Timeline <span class="nav-desc">Step-by-step arrival plan</span></a></li>
+          <li class="nav-item"><a href="mustread.html">MUST READ <span class="nav-desc">Enrolment paperwork</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <label class="region-label" for="region-select-timeline">Region</label>
+        <select id="region-select-timeline" aria-label="Select region">
+          <option value="Hong Kong">Hong Kong</option>
+          <option value="China">China</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Australia">Australia</option>
+          <option value="Ireland">Ireland</option>
+          <option value="Malaysia">Malaysia</option>
+          <option value="Singapore">Singapore</option>
+          <option value="Canada">Canada</option>
+        </select>
+
+        <button id="theme-toggle-timeline" class="theme-toggle" aria-pressed="false">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="timeline-section">
+      <h2 class="section-heading">Arrival & Onboarding Timeline — Hong Kong (international students)</h2>
+
+      <p>Interactive timeline with estimated months and durations (general guidance). Click any row to expand details. Use the university filter to reveal uni-specific notes.</p>
+
+      <div class="timeline-controls">
+        <label for="uni-filter">Show university-specific dates:</label>
+        <select id="uni-filter">
+          <option value="all">All / General</option>
+          <option value="HKU">HKU</option>
+          <option value="HKUST">HKUST</option>
+          <option value="PolyU">PolyU</option>
+          <option value="CityU">CityU</option>
+        </select>
+      </div>
+
+      <ol class="timeline-list" id="timeline-list">
+        <!-- Offer received -->
+        <li class="timeline-item" data-event="offer">
+          <button class="timeline-toggle" aria-expanded="false">
+            Offer received — Accept & Pay deposit
+            <span class="timeline-marker" aria-hidden="true">Any time · Action: same day</span>
+          </button>
+          <div class="timeline-body">
+            <p>Accept the offer and pay any deposit to trigger issuance of the formal admission letter and visa support documents.</p>
+            <ul>
+              <li>Why: Admission letter is required for student visa.</li>
+              <li>How long: Typically immediate to a few days for university paperwork.</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Apply for Visa -->
+        <li class="timeline-item" data-event="visa">
+          <button class="timeline-toggle" aria-expanded="false">
+            Apply for Hong Kong Student Visa / Entry Permit
+            <span class="timeline-marker" aria-hidden="true">2–3 months before arrival · ~6 weeks</span>
+          </button>
+          <div class="timeline-body">
+            <p>Begin your student visa application as soon as you have the admission letter. Universities often help forward documents or provide a visa pack.</p>
+            <ul>
+              <li>Processing: ~6 weeks typically; allow 8+ weeks during busy months (June–Aug).</li>
+              <li>Documents: passport, admission letter, proof of funds, guardian consent if required.</li>
+            </ul>
+
+            <div class="uni-subitems" data-uni="HKU">
+              <h4>HKU</h4>
+              <p>Target: 10–12 weeks before term start.</p>
+            </div>
+            <div class="uni-subitems" data-uni="HKUST">
+              <h4>HKUST</h4>
+              <p>Allow 6–8 weeks during peak months.</p>
+            </div>
+            <div class="uni-subitems" data-uni="PolyU">
+              <h4>PolyU</h4>
+              <p>Apply 2–3 months pre-arrival; follow the admissions checklist.</p>
+            </div>
+            <div class="uni-subitems" data-uni="CityU">
+              <h4>CityU</h4>
+              <p>Provide guardian details for under-18 students to avoid delays.</p>
+            </div>
+          </div>
+        </li>
+
+        <!-- Arrange guardian -->
+        <li class="timeline-item" data-event="guardian">
+          <button class="timeline-toggle" aria-expanded="false">
+            Arrange parental consent & local guardian (if under 18)
+            <span class="timeline-marker" aria-hidden="true">Immediately after offer · 1–7 days</span>
+          </button>
+          <div class="timeline-body">
+            <p>Complete parental consent forms and nominate a local guardian who can act in emergencies and for visa/local contact.</p>
+            <ul>
+              <li>Universities often require these forms before registration.</li>
+              <li>Time: filling forms is quick; processing depends on university (1–7 days).</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Book travel -->
+        <li class="timeline-item" data-event="travel">
+          <button class="timeline-toggle" aria-expanded="false">
+            Book travel & temporary accommodation
+            <span class="timeline-marker" aria-hidden="true">After visa approval · Arrive 1–14 days pre-term</span>
+          </button>
+          <div class="timeline-body">
+            <p>Book flights and short-term housing so you have time to settle and complete admin tasks (bank, SIM, HKID).</p>
+            <ul>
+              <li>Recommended arrival: 1–2 weeks before classes to set up essentials.</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- HKID -->
+        <li class="timeline-item" data-event="hkid">
+          <button class="timeline-toggle" aria-expanded="false">
+            Arrival — Apply for Hong Kong Identity Card (HKID)
+            <span class="timeline-marker" aria-hidden="true">Within 30 days of arrival · ~10 working days</span>
+          </button>
+          <div class="timeline-body">
+            <p>Register for an HKID if you stay >180 days. Book an appointment at the Registration of Persons Office or walk in.</p>
+            <ul>
+              <li>Bring: passport, entry permit, arrival slip, admission letter.</li>
+              <li>Processing time: typically ~10 working days; you receive a receipt to use in the meantime.</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Bank -->
+        <li class="timeline-item" data-event="bank">
+          <button class="timeline-toggle" aria-expanded="false">
+            Banking & payment setup
+            <span class="timeline-marker" aria-hidden="true">Within 1–2 weeks of arrival · same day–1 week</span>
+          </button>
+          <div class="timeline-body">
+            <p>Open a youth account with a parent/guardian present or use temporary workflows (parent’s Wise card, cash top-ups).</p>
+            <ul>
+              <li>Youth account: usually done in one branch visit; card mailing may take 3–10 business days.</li>
+              <li>Virtual banks: require 18+, onboarding 1–3 business days when eligible.</li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Phone -->
+        <li class="timeline-item" data-event="phone">
+          <button class="timeline-toggle" aria-expanded="false">
+            Get a local phone number (SIM)
+            <span class="timeline-marker" aria-hidden="true">On arrival · activation in minutes</span>
+          </button>
+          <div class="timeline-body">
+            <p>Buy a prepaid SIM at convenience stores or mobile shops and register with passport/HKID. Prepaid activation is immediate; postpaid requires adult contract holder.</p>
+          </div>
+        </li>
+
+        <!-- Registration & orientation -->
+        <li class="timeline-item" data-event="register">
+          <button class="timeline-toggle" aria-expanded="false">
+            University registration & orientation
+            <span class="timeline-marker" aria-hidden="true">1–2 weeks before term · 1–3 days</span>
+          </button>
+          <div class="timeline-body">
+            <p>Complete registration, submit documents, and attend orientation sessions. If under 18, ensure parental consent and guardian details are submitted.</p>
+
+            <div class="uni-subitems" data-uni="HKU">
+              <strong>HKU:</strong> teaching typically begins early September.
+            </div>
+            <div class="uni-subitems" data-uni="HKUST">
+              <strong>HKUST:</strong> classes typically start the first week of September.
+            </div>
+            <div class="uni-subitems" data-uni="PolyU">
+              <strong>PolyU:</strong> Semester 1 often starts 31 Aug.
+            </div>
+            <div class="uni-subitems" data-uni="CityU">
+              <strong>CityU:</strong> Semester A starts late Aug/early Sep.
+            </div>
+          </div>
+        </li>
+
+        <!-- Settled -->
+        <li class="timeline-item" data-event="settled">
+          <button class="timeline-toggle" aria-expanded="false">
+            Receive HKID & be fully settled
+            <span class="timeline-marker" aria-hidden="true">~2 weeks after arrival · settled in 2–4 weeks</span>
+          </button>
+          <div class="timeline-body">
+            <p>After receiving HKID and setting up local accounts and phone, you will be fully able to access services, student discounts, and local banking features.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="timeline-sources">
+        <h4>Sources</h4>
+        <ul>
+          <li><a href="https://www.immd.gov.hk/eng/services/visas/study.html" target="_blank">Hong Kong Immigration — Student visas</a></li>
+          <li><a href="https://www.immd.gov.hk/eng/services/hkid/reg_new_arrivals.html" target="_blank">HKID registration for new arrivals</a></li>
+          <li><a href="https://aas.hku.hk/important-academic-dates/" target="_blank">HKU — Academic dates</a></li>
+          <li><a href="https://registry.hkust.edu.hk/resource-library/calendar-dates-2026-27" target="_blank">HKUST — Calendar</a></li>
+          <li><a href="https://www.polyu.edu.hk/ar/students-in-taught-programmes/academic-calendar/" target="_blank">PolyU — Academic calendar</a></li>
+          <li><a href="https://www.cityu.edu.hk/calendar/academic/2026-2027" target="_blank">CityU — Academic calendar</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left"><small>© <span id="year-timeline"></span> LOL You’re Underage</small></div>
+      <div class="footer-right"><a href="index.html">Home</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+  <!-- Keep the global script, then a small inline fallback to ensure expand/collapse works -->
+  <script src="script.js"></script>
+  <script>
+    // Inline fallback: ensure timeline toggles work even if script.js didn't attach handlers
+    (function(){
+      function initTimelineFallback(){
+        const list = document.getElementById('timeline-list');
+        if(!list) return;
+        list.querySelectorAll('.timeline-toggle').forEach(btn=>{
+          // avoid double-binding
+          if(btn.dataset.fallbackAttached) return;
+          btn.dataset.fallbackAttached = '1';
+          btn.addEventListener('click', (e) => {
+            const item = btn.closest('.timeline-item');
+            if(!item) return;
+            const body = item.querySelector('.timeline-body');
+            if(!body) return;
+            const open = body.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        });
+        // Also wire uni filter if not already
+        const uniFilter = document.getElementById('uni-filter');
+        if(uniFilter){
+          uniFilter.addEventListener('change', (e) => {
+  const val = e.target.value;
+
+  document.querySelectorAll('.uni-subitems').forEach(el => {
+    const uni = el.getAttribute('data-uni');
+
+    if (val === 'all' || uni === val) {
+      // make the uni note itself visible
+      el.style.display = '';
+
+      // make sure its parent timeline body is open so the note is actually visible
+      const body = el.closest('.timeline-body');
+      if (body && !body.classList.contains('open')) {
+        body.classList.add('open');
+        // update the toggle button's aria-expanded (the button is the previous sibling)
+        const toggle = body.previousElementSibling;
+        if (toggle && toggle.classList.contains('timeline-toggle')) {
+          toggle.setAttribute('aria-expanded', 'true');
+        }
+      }
+    } else {
+      el.style.display = 'none';
+    }
+  });
+});
+          });
+          // trigger initial state
+          uniFilter.dispatchEvent(new Event('change'));
+        }
+      }
+      if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initTimelineFallback);
+      else initTimelineFallback();
+    })();
+  </script>
+</body>
+</html>

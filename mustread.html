@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MUST READ — LOL You’re Underage</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="site-logo" src="logo.png" alt="LOL You're Underage logo" width="55" height="62"><span class="site-title">LOL You’re Underage</span></a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-mustread" id="nav-toggle-mustread">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="primary-nav-mustread" class="nav-list">
+          <li class="nav-item"><a href="index.html">Home <span class="nav-desc">Quick start & overview</span></a></li>
+          <li class="nav-item"><a href="about.html">About <span class="nav-desc">Why this site exists</span></a></li>
+          <li class="nav-item"><a href="finance.html">Finance <span class="nav-desc">Banking & payment tips</span></a></li>
+          <li class="nav-item"><a href="phone.html">Phone Plans <span class="nav-desc">Getting a local number</span></a></li>
+          <li class="nav-item"><a href="timeline.html">Timeline <span class="nav-desc">Step-by-step arrival plan</span></a></li>
+          <li class="nav-item"><a href="mustread.html">MUST READ <span class="nav-desc">Enrolment paperwork</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <label class="region-label" for="region-select-mustread">Region</label>
+        <select id="region-select-mustread" aria-label="Select region">
+          <option value="Hong Kong">Hong Kong</option>
+          <option value="China">China</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Australia">Australia</option>
+          <option value="Ireland">Ireland</option>
+          <option value="Malaysia">Malaysia</option>
+          <option value="Singapore">Singapore</option>
+          <option value="Canada">Canada</option>
+        </select>
+
+        <button id="theme-toggle-mustread" class="theme-toggle" aria-pressed="false">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MUST READ content (university-specific) -->
+  <main class="container">
+    <section class="mustread">
+      <h2 class="section-heading">MUST READ — University enrolment checklist (Hong Kong)</h2>
+
+      <div id="region-warning-mustread" class="region-warning" hidden>
+        <strong>Note:</strong> Content for this region is under construction.
+      </div>
+
+      <p>This checklist summarizes common requirements for under-18 international students when enrolling in Hong Kong universities. Always consult the university’s official pages linked below before completing your application/visa.</p>
+
+      <!-- Per-university checklist -->
+      <article class="uni-checklist">
+
+        <h3> <img class="uni-logo" src="1d@750.jpg" alt="The University of Hong Kong logo" width="180" height="200" loading="lazy"> The University of Hong Kong (HKU) </h3>
+        <ul>
+          <li>Parental consent form: a parent/guardian must sign the university consent form (used for registration and some activities).</li>
+          <li>Nominate a local guardian or sponsor for visa purposes (an adult in Hong Kong or the university’s nominated contact).</li>
+          <li>Emergency contact & medical consent: provide details so the university can act in case of emergency.</li>
+          <li>Reference: HKU guidance for students under 18 — see student services pages.</li>
+        </ul>
+
+        <h3><img class="uni-logo" src="hkust.png" width="180" height="200" loading="lazy"> HKUST</h3>
+        <ul>
+          <li>Parent/guardian consent during enrollment.</li>
+          <li>Nomination of a local guardian for immigration / emergency contact.</li>
+          <li>Follow HKUST admissions guidance for non-local students; check for student visa documentation list.</li>
+        </ul>
+
+        <h3><img class="uni-logo" src="polyu.png" width="180" height="200" loading="lazy"> The Hong Kong Polytechnic University (PolyU)</h3>
+        <ul>
+          <li>Letter of Consent or equivalent parental signature required after offer acceptance and before registration.</li>
+          <li>Local guardian nominee for under-18 non-local students.</li>
+        </ul>
+
+        <h3><img class="uni-logo" src="cityu.png" width="180" height="200" loading="lazy"> City University of Hong Kong (CityU)</h3>
+        <ul>
+          <li>Parental Consent Form for students under 18 (must be submitted).</li>
+          <li>Local guardian nomination for visa/emergency contact.</li>
+          <li>Reference: CityU Parental Consent Form (PDF) and student services guidance.</li>
+        </ul>
+      </article>
+
+      <p class="references"><strong>Official references used:</strong>
+        <ul>
+          <li><a href="https://wp2.cedars.hku.hk/nonlocal/2022/05/06/students-under-18/" target="_blank" rel="noopener">HKU — Students Under 18 guidance</a></li>
+          <li><a href="https://www.polyu.edu.hk/study/ug/admissions/international-other-qualifications/international-other-qualifications-students-under" target="_blank" rel="noopener">PolyU — Students under 18</a></li>
+          <li><a href="https://www.cityu.edu.hk/arro/file/enrl/Parental_Consent_Form_for_student_under_18.pdf" target="_blank" rel="noopener">CityU — Parental Consent Form</a></li>
+        </ul>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left"><small>© <span id="year-mustread"></span> LOL You’re Underage</small></div>
+      <div class="footer-right"><a href="index.html">Home</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

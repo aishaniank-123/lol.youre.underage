@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phone Plans — LOL You’re Underage</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-light">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img class="site-logo" src="logo.png" alt="LOL You're Underage logo" width="55" height="62"><span class="site-title">LOL You’re Underage</span></a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-phone" id="nav-toggle-phone">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="primary-nav-phone" class="nav-list">
+          <li class="nav-item"><a href="index.html">Home <span class="nav-desc">Quick start & overview</span></a></li>
+          <li class="nav-item"><a href="about.html">About <span class="nav-desc">Why this site exists</span></a></li>
+          <li class="nav-item"><a href="finance.html">Finance <span class="nav-desc">Banking & payment tips</span></a></li>
+          <li class="nav-item"><a href="phone.html">Phone Plans <span class="nav-desc">Getting a local number</span></a></li>
+          <li class="nav-item"><a href="timeline.html">Timeline <span class="nav-desc">Step-by-step arrival plan</span></a></li>
+          <li class="nav-item"><a href="mustread.html">MUST READ <span class="nav-desc">Enrolment paperwork</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <label class="region-label" for="region-select-phone">Region</label>
+        <select id="region-select-phone" aria-label="Select region">
+          <option value="Hong Kong">Hong Kong</option>
+          <option value="China">China</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+          <option value="Australia">Australia</option>
+          <option value="Ireland">Ireland</option>
+          <option value="Malaysia">Malaysia</option>
+          <option value="Singapore">Singapore</option>
+          <option value="Canada">Canada</option>
+        </select>
+
+        <button id="theme-toggle-phone" class="theme-toggle" aria-pressed="false">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main class="container">
+    <section class="phone">
+      <h2 class="section-heading">Phone Plans — Hong Kong (region)</h2>
+
+      <div id="region-warning-phone" class="region-warning" hidden>
+        <strong>Note:</strong> Content for this region is under construction.
+      </div>
+
+      <div class="two-column phone-columns">
+        <div class="col not-allowed">
+          <h3>Postpaid restrictions (what you may not be able to do)</h3>
+          <ul>
+            <li>Sign a postpaid contract if you are under 18 — most carriers require the contract be signed by an adult (parent/guardian).</li>
+            <li>Some carriers may require ID and proof of address for the contract holder (adult).</li>
+          </ul>
+
+          <p><strong>Typical carriers:</strong> China Mobile Hong Kong, CSL (HKT), SmarTone, 3 Hong Kong, China Unicom Hong Kong — all commonly require an adult to be the contract holder for postpaid lines. See carrier policy links below.</p>
+        </div>
+
+        <div class="col solutions">
+          <h3>Temporary solutions & options (prepaid & family arrangements)</h3>
+          <ul>
+            <li><strong>Prepaid SIM cards:</strong> Widely available from convenience stores. Real-name registration (passport/HKID) is required, but a local bank account is not.</li>
+            <li><strong>Postpaid via parent/guardian:</strong> Ask a parent/guardian to be the contract holder and add you as a user on the line.</li>
+            <li><strong>Carriers that offer easy prepaid options:</strong> CMHK, CSL, SmarTone, 3HK and China Unicom all offer prepaid products; these do not require a local bank account (cash or top-up cards accepted). For postpaid plans, minors usually need an adult contract holder.</li>
+          </ul>
+
+          <p class="references"><strong>References:</strong>
+            <ul>
+              <li><a href="https://www.hk.chinamobile.com/en/personal/prepaid/card.html" target="_blank" rel="noopener">China Mobile HK — Prepaid</a></li>
+              <li><a href="https://www.hkcsl.com/en/prepaid/" target="_blank" rel="noopener">CSL — Prepaid</a></li>
+              <li><a href="https://www.smartone.com/en/mobile_and_price_plans/prepaid/index.jsp" target="_blank" rel="noopener">SmarTone — Prepaid</a></li>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left"><small>© <span id="year-phone"></span> LOL You’re Underage</small></div>
+      <div class="footer-right"><a href="index.html">Home</a> · <a href="about.html">About</a></div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

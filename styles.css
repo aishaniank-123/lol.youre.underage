@@ -1,0 +1,378 @@
+/* styles.css — updated: fixes logo circle and nav hover descriptions + preserves dark-mode rules */
+
+/* ========== Variables & base ========== */
+:root{
+  --cream: #FFFBF5;
+  --navy:  #1C1C69;
+  --orange: #F57627;
+  --muted: #6b6b70;
+  --page-dark-bg: #0f1223;
+  --max-width: 1100px;
+
+  --font-sans: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-serif: 'Playfair Display', serif;
+
+  --heading-size: 30px;
+  --body-size: 12px;
+}
+
+:root{
+  --cream: #FFFBF5;
+  --navy:  #1C1C69;
+  --orange: #F57627;
+  --muted: #6b6b70;
+  --page-dark-bg: #0f1223; /* deep blue used for dark page background */
+  --max-width: 1100px;
+
+  --font-sans: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-serif: 'Playfair Display', serif;
+
+  --heading-size: 30px; /* user requested headings size 30 */
+  --body-size: 12px;    /* user requested body size 12 */
+}
+
+/* Light & dark theme backgrounds */
+body {
+  margin:0;
+  font-family: var(--font-sans);
+  background: var(--cream);
+  color: var(--navy);
+  font-size: var(--body-size);
+  line-height: 1.45;
+}
+
+/* Dark theme */
+body.theme-dark{
+  background: var(--page-dark-bg);
+  color: #e6e6f0;
+}
+
+.container { max-width: var(--max-width); margin: 0 auto; padding: 1rem; }
+
+/* Header / Nav */
+.site-header {
+  background: linear-gradient(90deg, rgba(255,255,255,0.85), rgba(255,255,255,0.65));
+  border-bottom: 1px solid rgba(28,28,105,0.06);
+  position: sticky;
+  top:0;
+  z-index: 40;
+  backdrop-filter: blur(6px);
+}
+
+.header-inner { display:flex; gap:1rem; align-items:center; justify-content:space-between; padding: 0.6rem 0; }
+
+/* Logo placeholder — FIX: force fixed square and prevent flex shrink so it stays a circle */
+.logo { display:flex; align-items:center; gap:0.6rem; text-decoration:none; color:var(--navy); }
+.logo-placeholder {
+  width:40px;
+  height:40px;
+  min-width:40px;
+  min-height:40px;
+  flex:0 0 40px; /* never shrink or grow */
+  background:var(--orange);
+  border-radius:50%;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+  display:inline-block;
+}
+
+.site-title { font-weight:700; font-size:14px; font-family:var(--font-sans); }
+
+/* Nav list */
+.nav-list { list-style:none; display:flex; gap:0.6rem; margin:0; padding:0; align-items:center; }
+.nav-item { position:relative; }
+.nav-item a { display:inline-block; padding:0.5rem 0.6rem; color:var(--navy); text-decoration:none; font-weight:600; font-family:var(--font-sans); font-size:13px; border-radius:6px; transition: background 160ms, color 160ms; }
+
+/* Hover behaviour: color change on link */
+.nav-item a:hover, .nav-item a:focus { background: rgba(245,118,39,0.08); color: var(--navy); }
+
+/* nav description: HIDDEN by default, appears on hover/focus-within */
+/* Positioned absolutely below the nav item so it appears as an extension of the nav */
+.nav-item .nav-desc {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  white-space: nowrap;
+  background: transparent;
+  color: var(--muted);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(-6px);
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 160ms ease, transform 160ms ease, visibility 160ms;
+  z-index: 50;
+}
+
+/* Show the description when the user hovers or focuses the nav item */
+.nav-item:hover .nav-desc,
+.nav-item:focus-within .nav-desc {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+/* region & actions */
+.header-actions { display:flex; gap:0.6rem; align-items:center; }
+#region-select, select { padding:6px 8px; border-radius:6px; border:1px solid rgba(0,0,0,0.08); font-size:12px; }
+
+/* burger */
+.nav-toggle { display:none; background:none; border:0; padding:6px; cursor:pointer; }
+.hamburger { width:22px; height:2px; background:var(--navy); display:block; position:relative; }
+.hamburger::after, .hamburger::before { content:""; position:absolute; left:0; right:0; height:2px; background:var(--navy); }
+.hamburger::before { top:-6px; }
+.hamburger::after { top:6px; }
+
+/* Hero */
+.hero { padding:2rem 0; }
+.hero-inner { display:flex; gap:1.4rem; align-items:center; justify-content:space-between; }
+.hero-text { flex:1; max-width:56ch; }
+.hero-heading { font-family: var(--font-serif); font-size: 42px; margin:0 0 0.6rem 0; color:var(--navy); line-height:1.05; }
+.hero-sub { font-size:0.6em; display:block; color:var(--muted); font-family:var(--font-sans); font-weight:600; margin-top:6px; }
+.hero-lead { margin:0.6rem 0 1.2rem 0; font-size:14px; color:var(--muted); }
+.hero-image { width:36%; text-align:center; }
+.image-placeholder { background: linear-gradient(135deg, rgba(28,28,105,0.06), rgba(245,118,39,0.04)); border-radius:8px; padding:2.6rem; color:var(--muted); }
+.image-placeholder.hk-campus { width:100%; height:220px; display:flex; align-items:center; justify-content:center; border-radius:12px; }
+
+/* buttons */
+.btn { display:inline-block; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:700; font-family:var(--font-sans); font-size:13px; }
+.btn.primary { background:var(--navy); color:white; }
+.btn.ghost { border:2px solid var(--navy); color:var(--navy); background:transparent; }
+
+/* Sections */
+.section-heading { font-size: var(--heading-size); font-weight:700; margin:1.2rem 0 0.4rem 0; color:var(--navy); font-family:var(--font-sans); }
+.how-to .steps { padding-left:1.1rem; }
+
+/* Two-column */
+.two-column { display:flex; gap:1rem; margin-top:1rem; }
+.col { flex:1; padding:1rem; border-radius:10px; min-height:160px; }
+.not-allowed { background: rgba(28,28,105,0.04); }
+.solutions { background: rgba(245,118,39,0.05); }
+
+/* Fix: even two-column distribution + responsive bank SVG */
+.two-column {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch; /* make columns equal height */
+}
+
+/* Ensure each column shares space equally and allows inner elements to stretch */
+.col {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column; /* allow inner content to stretch vertically */
+  min-width: 0; /* prevents long children from breaking flex */
+}
+
+/* Make the bank matrix responsive and not force extra width */
+.bank-matrix {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  margin-top: 12px;
+}
+
+/* Ensure the inline SVG scales to the column width */
+.bank-matrix svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Let right column content flow and align neatly */
+.col.solutions {
+  justify-content: flex-start;
+}
+
+/* If you want the right column to visually match height by stretching children: */
+/* Uncomment the next rule if you want each direct child to expand */
+.col.solutions > * {
+  /* flex: 1 1 auto; */
+}
+
+/* Prevent overflow of long text inside SVG text nodes */
+.bank-matrix text {
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+/* bank matrix container */
+.bank-matrix { margin-top:12px; border-radius:8px; overflow:hidden; box-shadow:0 8px 18px rgba(0,0,0,0.06); }
+
+/* placeholders */
+.author-image-placeholder .image-placeholder.author { height:120px; width:120px; border-radius:10px; display:inline-flex; align-items:center; justify-content:center; }
+
+
+.uni-logo-wrap {
+  width: 72px;
+  height: 48px;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 6px;
+  overflow: hidden;
+  background: transparent;
+}
+
+/* the <img> inside the wrapper fills it and preserves aspect ratio */
+.uni-logo-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* preserve the previous placeholder visuals for any remaining placeholders */
+.image-placeholder.small {
+  width: 72px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+
+.image-placeholder.full { width:100%; height:160px; display:flex; align-items:center; justify-content:center; border-radius:12px; }
+
+/* Timeline styles */
+.timeline-section { padding: 1rem 0 2rem 0; }
+.timeline-controls { margin:1rem 0; display:flex; gap:0.6rem; align-items:center; }
+.timeline-list { list-style:none; padding:0; margin:0; }
+.timeline-item { margin:12px 0; border-left:3px solid rgba(28,28,105,0.12); padding-left:12px; }
+.timeline-toggle { background:transparent; border:0; padding:0; font-weight:700; font-size:15px; cursor:pointer; color:var(--navy); }
+.timeline-body { margin-top:8px; padding:10px 12px; background: rgba(28,28,105,0.03); border-radius:8px; display:none; }
+.timeline-body.open { display:block; }
+.uni-subitems { margin-top:8px; padding-left:12px; border-left:2px dashed rgba(0,0,0,0.04); }
+
+/* (paste this into your existing styles.css in place of or appended after the Timeline styles section) */
+
+/* Timeline marker / badge styling */
+.timeline-marker {
+  display: inline-block;
+  background: #fff3cd; /* light yellow badge */
+  color: #664d03;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Small secondary line inside marker (optional) */
+.timeline-marker .muted-line {
+  display:block;
+  font-size:11px;
+  font-weight:500;
+  opacity:0.9;
+  margin-top:4px;
+  color: #6b6b70;
+}
+
+/* Dark-mode marker overrides */
+body.theme-dark .timeline-marker {
+  background: rgba(245,118,39,0.12); /* soft orange on dark background */
+  color: #fff6ee;
+}
+body.theme-dark .timeline-marker .muted-line {
+  color: rgba(255,255,245,0.85);
+}
+
+/* ensure timeline-body spacing for badge */
+.timeline-body .timeline-marker { margin-bottom:10px; display:block; }
+
+/* small text */
+.muted { color:var(--muted); font-size:12px; }
+.small { font-size:12px; }
+
+/* Footer */
+.site-footer { border-top:1px solid rgba(28,28,105,0.06); padding:1rem 0; margin-top:2rem; background:transparent; }
+.footer-inner { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+
+/* Responsive */
+@media (max-width: 880px) {
+  .hero-inner { flex-direction:column-reverse; }
+  .hero-image { width:100%; }
+  .two-column { flex-direction:column; }
+  .nav-list { display:none; flex-direction:column; background:var(--cream); position:absolute; right:1rem; top:64px; padding:0.8rem; border-radius:8px; box-shadow:0 12px 24px rgba(0,0,0,0.08); }
+  .nav-toggle { display:block; }
+  .bank-matrix svg { width:100%; height:auto; }
+}
+@media (max-width:420px){
+  .hero-heading { font-size:28px; }
+  .site-title { display:none; }
+}
+
+@media (min-width: 880px) {
+  .hero-image {
+    margin-left: -40px; /* adjust value until it looks right */
+  }
+}
+
+/* ========== Dark-mode specific overrides (kept and extended) ========== */
+
+/* Invert header color to page dark background */
+body.theme-dark .site-header {
+  background: var(--page-dark-bg) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Nav links & logo are cream on dark header */
+body.theme-dark .nav-item a,
+body.theme-dark .logo,
+body.theme-dark .site-title {
+  color: var(--cream) !important;
+}
+
+/* hamburger lines visible */
+body.theme-dark .hamburger,
+body.theme-dark .hamburger::before,
+body.theme-dark .hamburger::after {
+  background: var(--cream);
+}
+
+/* Headings orange in dark mode */
+body.theme-dark .section-heading,
+body.theme-dark .hero-heading {
+  color: var(--orange) !important;
+}
+
+/* All non-nav links orange in dark mode */
+body.theme-dark a { color: var(--orange); }
+
+/* Buttons: MUST READ ghost orange, primary stays navy */
+body.theme-dark .hero .btn.ghost {
+  background: var(--orange);
+  color: #ffffff;
+  border-color: var(--orange);
+}
+body.theme-dark .btn.primary {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+/* Nav-contained buttons remain cream */
+body.theme-dark .nav-item .btn {
+  color: var(--cream) !important;
+  border-color: rgba(255,255,255,0.12) !important;
+  background: transparent !important;
+}
+
+/* Ensure two-column contrasts in dark mode */
+body.theme-dark .not-allowed { background: rgba(255,255,255,0.03); }
+body.theme-dark .solutions { background: rgba(245,118,39,0.08); }
+
+/* bank matrix appearance in dark mode */
+body.theme-dark .bank-matrix svg { filter: brightness(0.95) contrast(1.02); }
+
+/* Footer links */
+body.theme-dark .site-footer a { color: rgba(255,255,245,0.9); text-decoration:underline; }
+
+/* Accessibility: focus outlines */
+body.theme-dark a:focus, body.theme-dark button:focus {
+  outline: 3px solid rgba(245,118,39,0.18);
+  outline-offset: 2px;
+}
